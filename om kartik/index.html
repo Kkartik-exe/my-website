@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#4f46e5">
+    <title>OMKARTIK EDTECH - Launching 15 Feb 2026</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            min-height: 100vh;
+            background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #1a1a2e);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: #fff;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            padding: 40px 20px;
+            z-index: 1;
+        }
+        
+        .logo-container {
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        
+      .logo {
+    width: 180px;
+    height: 180px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    border: 4px solid rgba(255, 255, 255, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+        
+      .logo::before {
+    content: "";
+    position: absolute;
+    inset: -50%;
+    background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+}
+/* 🔥 IMPORTANT: image styling */
+.logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;     /* logo cut nahi hoga */
+    padding: 20px;
+    z-index: 1;              /* overlay ke upar rahe */
+}
+        
+        
+        }
+        
+        .logo-subtitle {
+            font-size: 18px;
+            color: #a0aec0;
+            margin-top: 10px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+        
+        .main-heading {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        @media (max-width: 768px) {
+            .main-heading {
+                font-size: 2.5rem;
+            }
+        }
+        
+        .tagline {
+            font-size: 1.3rem;
+            margin-bottom: 50px;
+            color: #cbd5e0;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        
+        .countdown-container {
+            margin: 60px auto;
+            max-width: 900px;
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .countdown-title {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #e2e8f0;
+        }
+        
+        .countdown {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .countdown-item {
+            flex: 1;
+            min-width: 140px;
+            background: rgba(30, 41, 59, 0.8);
+            border-radius: 15px;
+            padding: 25px 15px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .countdown-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .countdown-value {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(to right, #43e97b, #38f9d7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+        }
+        
+        .countdown-label {
+            font-size: 1rem;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-top: 10px;
+        }
+        
+        .launch-date {
+            font-size: 1.2rem;
+            margin-top: 30px;
+            color: #cbd5e0;
+        }
+        
+        .launch-date span {
+            color: #60a5fa;
+            font-weight: 600;
+        }
+        
+        .progress-container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: rgba(15, 23, 42, 0.5);
+            border-radius: 15px;
+            padding: 30px;
+        }
+        
+        .progress-title {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #e2e8f0;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 20px;
+            background: rgba(30, 41, 59, 0.8);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(to right, #4f46e5, #7c3aed);
+            border-radius: 10px;
+            width: 65%;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .progress-fill::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            background-image: linear-gradient(
+                -45deg, 
+                rgba(255, 255, 255, 0.2) 25%, 
+                transparent 25%, 
+                transparent 50%, 
+                rgba(255, 255, 255, 0.2) 50%, 
+                rgba(255, 255, 255, 0.2) 75%, 
+                transparent 75%, 
+                transparent
+            );
+            background-size: 50px 50px;
+            animation: move 2s linear infinite;
+            border-radius: 10px;
+        }
+        
+        @keyframes move {
+            0% { background-position: 0 0; }
+            100% { background-position: 50px 50px; }
+        }
+        
+        .progress-text {
+            display: flex;
+            justify-content: space-between;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+        
+        .description {
+            max-width: 800px;
+            margin: 50px auto;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #cbd5e0;
+            padding: 0 20px;
+        }
+        
+        .features {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin: 60px 0;
+        }
+        
+        .feature {
+            flex: 1;
+            min-width: 250px;
+            max-width: 300px;
+            background: rgba(15, 23, 42, 0.6);
+            padding: 30px 25px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .feature:hover {
+            background: rgba(30, 41, 59, 0.8);
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .feature-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+        
+        .feature-desc {
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+        
+        .notification {
+            background: rgba(15, 23, 42, 0.8);
+            border-radius: 15px;
+            padding: 25px;
+            max-width: 600px;
+            margin: 40px auto;
+            border-left: 5px solid #4f46e5;
+        }
+        
+        .notification-title {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #e2e8f0;
+        }
+        
+        .notification-text {
+            color: #cbd5e0;
+            line-height: 1.6;
+        }
+        
+        .live-badge {
+            display: inline-block;
+            background: linear-gradient(to right, #f43f5e, #ec4899);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-left: 10px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+        
+        .footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            width: 100%;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+        
+        .pwa-install {
+            margin-top: 20px;
+        }
+        
+        .install-btn {
+            background: linear-gradient(to right, #4f46e5, #7c3aed);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 5px 15px rgba(79, 70, 229, 0.4);
+        }
+        
+        .install-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(79, 70, 229, 0.5);
+        }
+        
+        .floating-elements {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        
+        .floating-element {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.03);
+            animation: float 15s infinite linear;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(-1000px) rotate(720deg); }
+        }
+        
+        .contact-info {
+            margin-top: 30px;
+            color: #94a3b8;
+        }
+        
+        .contact-info a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .current-date {
+            font-size: 1rem;
+            color: #94a3b8;
+            margin-top: 10px;
+        }
+        
+        .current-date span {
+            color: #60a5fa;
+            font-weight: 600;
+        }
+    </style>
+    
+    <!-- PWA manifest -->
+    <link rel="manifest" id="manifest">
+    
+    <script>
+        // Create dynamic manifest for PWA
+        const manifest = {
+            "name": "OMKARTIK EDTECH",
+            "short_name": "OMKARTIK EdTech",
+            "description": "Revolutionizing education with cutting-edge technology",
+            "start_url": "/",
+            "display": "standalone",
+            "background_color": "#0f172a",
+            "theme_color": "#4f46e5",
+            "icons": [
+                {
+                    "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%234f46e5'/><text x='50' y='65' text-anchor='middle' font-size='50' fill='white'>O</text></svg>",
+                    "sizes": "192x192",
+                    "type": "image/svg+xml"
+                },
+                {
+                    "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%234f46e5'/><text x='50' y='65' text-anchor='middle' font-size='50' fill='white'>O</text></svg>",
+                    "sizes": "512x512",
+                    "type": "image/svg+xml"
+                }
+            ]
+        };
+        
+        // Set the manifest dynamically
+        document.getElementById('manifest').setAttribute('href', 'data:application/manifest+json,' + encodeURIComponent(JSON.stringify(manifest)));
+    </script>
+</head>
+<body>
+    <div class="floating-elements" id="floatingElements"></div>
+    
+    <div class="container">
+    <div class="logo-container">
+        <div class="logo">
+            <img src="ok.png" alt="OMKARTIK Logo" class="logo-img">
+        </div>
+        <h1 class="logo-subtitle">OMKARTIK EDTECH PRIVATE LIMITED</h1>
+    </div>
+</div>
+
+        
+        <h1 class="main-heading">Revolutionizing Education with Technology</h1>
+        
+        <p class="tagline">We're building an innovative platform that will transform how students learn, teachers teach, and institutions operate. Get ready for a new era of education!</p>
+        
+        <div class="countdown-container">
+            <h2 class="countdown-title">Website Goes Live In:</h2>
+            <div class="countdown">
+                <div class="countdown-item">
+                    <div class="countdown-value" id="days">000</div>
+                    <div class="countdown-label">Days</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="hours">00</div>
+                    <div class="countdown-label">Hours</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="minutes">00</div>
+                    <div class="countdown-label">Minutes</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="seconds">00</div>
+                    <div class="countdown-label">Seconds</div>
+                </div>
+            </div>
+            <div class="launch-date">Website Goes Live On: <span>15 February 2026</span></div>
+            <div class="current-date">Today's Date: <span id="currentDate">Loading...</span></div>
+        </div>
+        
+        <div class="progress-container">
+            <h3 class="progress-title">Development Progress</h3>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            <div class="progress-text">
+                <span>Development Started</span>
+                <span>65% Complete</span>
+                <span>Launch Ready</span>
+            </div>
+        </div>
+        
+        <div class="description">
+            <p>OMKARTIK EDTECH PRIVATE LIMITED is on a mission to bridge the gap between traditional education and modern technological advancements. Our platform will offer personalized learning experiences, AI-powered analytics, and immersive educational tools.</p>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🚀</div>
+                <h3 class="feature-title">AI-Powered Learning</h3>
+                <p class="feature-desc">Adaptive learning paths powered by artificial intelligence to match each student's pace and style.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📊</div>
+                <h3 class="feature-title">Advanced Analytics</h3>
+                <p class="feature-desc">Comprehensive analytics dashboard for students, teachers, and administrators to track progress.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🌐</div>
+                <h3 class="feature-title">Global Classroom</h3>
+                <p class="feature-desc">Connect with educators and learners worldwide through our collaborative virtual classrooms.</p>
+            </div>
+        </div>
+        
+        <div class="notification">
+            <h3 class="notification-title">🚧 Website Under Construction</h3>
+            <p class="notification-text">We're working hard to build an exceptional platform for you. The wait will be worth it! Our team is currently at <strong>65% completion</strong> and we're on track to launch on <strong>15th February 2026</strong>.</p>
+            <p class="notification-text" style="margin-top: 15px;">Current Status: Finalizing backend infrastructure and UI/UX design <span class="live-badge">IN PROGRESS</span></p>
+        </div>
+        
+     
+        
+        <div class="contact-info">
+            <p>For inquiries, contact us at: <a href="mailto:kartik@omkartik.com">kartik@omkartik.com</a></p>
+            
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2026-2027 OMKARTIK EDTECH PRIVATE LIMITED. All Rights Reserved.</p>
+            <p>Transforming Education Through Innovation</p>
+        </div>
+    </div>
+
+    <script>
+        // Create floating background elements
+        const floatingElements = document.getElementById('floatingElements');
+        for (let i = 0; i < 20; i++) {
+            const element = document.createElement('div');
+            element.classList.add('floating-element');
+            
+            // Random size
+            const size = Math.random() * 60 + 10;
+            element.style.width = `${size}px`;
+            element.style.height = `${size}px`;
+            
+            // Random position
+            element.style.left = `${Math.random() * 100}%`;
+            element.style.top = `${Math.random() * 100}%`;
+            
+            // Random animation delay and duration
+            element.style.animationDelay = `${Math.random() * 15}s`;
+            element.style.animationDuration = `${15 + Math.random() * 20}s`;
+            
+            floatingElements.appendChild(element);
+        }
+        
+        // Function to format date
+        function formatDate(date) {
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            return date.toLocaleDateString('en-US', options);
+        }
+        
+        // Display current date
+        const now = new Date();
+        document.getElementById('currentDate').textContent = formatDate(now);
+        
+        // Set the launch date: 15 February 2026 at 10:00 AM
+        const launchDate = new Date('February 15, 2026 10:00:00').getTime();
+        
+        // Update countdown every second
+        const countdown = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = launchDate - now;
+            
+            // If launch date has passed
+            if (distance < 0) {
+                clearInterval(countdown);
+                document.querySelector('.countdown-title').innerHTML = "We're Live! <span class='live-badge'>LIVE NOW</span>";
+                document.querySelector('.launch-date').innerHTML = "Website is now live! Visit us at: <span>www.omkartik.com</span>";
+                document.querySelector('.progress-fill').style.width = "100%";
+                document.querySelector('.progress-text').innerHTML = '<span>Development Started</span><span>100% Complete</span><span>Launch Complete</span>';
+                
+                document.getElementById('days').textContent = "00";
+                document.getElementById('hours').textContent = "00";
+                document.getElementById('minutes').textContent = "00";
+                document.getElementById('seconds').textContent = "00";
+                
+                // Update notification
+                document.querySelector('.notification-title').innerHTML = "🎉 Website is Live!";
+                document.querySelector('.notification-text').innerHTML = "Our platform is now live! Visit us at <strong>www.omkartik.com</strong> to explore our revolutionary educational tools and services.";
+                
+                return;
+            }
+            
+            // Calculate days, hours, minutes, seconds
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            // Update display
+            document.getElementById('days').textContent = days.toString().padStart(3, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+            
+            // Update progress bar based on time passed
+            const totalDuration = 365 * 2; // Approximately 2 years from start to launch
+            const daysPassed = 365 - days; // Approximate days passed
+            const progressPercentage = Math.min(65 + (daysPassed / totalDuration * 35), 99); // Cap at 99% until launch
+            document.querySelector('.progress-fill').style.width = `${progressPercentage}%`;
+            document.querySelector('.progress-text span:nth-child(2)').textContent = `${Math.round(progressPercentage)}% Complete`;
+            
+        }, 1000);
+        
+       
+        // Service Worker Registration for PWA
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('data:text/javascript,console.log("Service Worker Registered");')
+                .then(registration => {
+                    console.log('ServiceWorker registration successful');
+                })
+                .catch(err => {
+                    console.log('ServiceWorker registration failed: ', err);
+                });
+            });
+        }
+        
+        // Update current date every minute
+        setInterval(() => {
+            const now = new Date();
+            document.getElementById('currentDate').textContent = formatDate(now);
+        }, 60000);
+    </script>
+</body>
+</html>
